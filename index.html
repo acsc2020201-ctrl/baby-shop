@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>棉花糖寶貝屋｜寶寶試穿間 — 先看寶寶穿起來的樣子，再去蝦皮購買</title>
+<meta name="description" content="棉花糖寶貝屋精選寶寶衣服：選男寶寶或女寶寶，點衣服馬上試穿、360° 旋轉看細節，喜歡就前往蝦皮購買。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="棉花糖寶貝屋">
+<meta property="og:title" content="棉花糖寶貝屋｜寶寶試穿間">
+<meta property="og:description" content="選男寶寶或女寶寶，點衣服馬上試穿、360° 旋轉看細節，喜歡就前往蝦皮購買。">
+<meta property="og:url" content="https://acsc2020201-ctrl.github.io/baby-shop/">
+<meta property="og:image" content="https://acsc2020201-ctrl.github.io/baby-shop/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="棉花糖寶貝屋｜寶寶試穿間">
+<meta name="twitter:description" content="選男寶寶或女寶寶，點衣服馬上試穿、360° 旋轉看細節。">
+<meta name="twitter:image" content="https://acsc2020201-ctrl.github.io/baby-shop/img/og.jpg">
+<meta name="theme-color" content="#ffe3ea">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="screen-select" data-g="">
+<div id="bg" aria-hidden="true">
+  <svg class="cloud c1" viewBox="0 0 100 60"><path d="M25 52a18 18 0 0 1 2-36 24 24 0 0 1 46 6 15 15 0 0 1 2 30z" fill="#fff"/></svg>
+  <svg class="cloud c2" viewBox="0 0 100 60"><path d="M25 52a18 18 0 0 1 2-36 24 24 0 0 1 46 6 15 15 0 0 1 2 30z" fill="#fff"/></svg>
+  <svg class="cloud c3" viewBox="0 0 100 60"><path d="M25 52a18 18 0 0 1 2-36 24 24 0 0 1 46 6 15 15 0 0 1 2 30z" fill="#fff"/></svg>
+  <svg class="star s1" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.7-5.3 4.8 1.6 7L12 17.3 5.7 21l1.6-7L2 9.3l7.1-.7z" fill="#ffd45e"/></svg>
+  <svg class="star s2" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.7-5.3 4.8 1.6 7L12 17.3 5.7 21l1.6-7L2 9.3l7.1-.7z" fill="#ffb3c6"/></svg>
+  <svg class="star s3" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.7-5.3 4.8 1.6 7L12 17.3 5.7 21l1.6-7L2 9.3l7.1-.7z" fill="#9ad0ff"/></svg>
+  <span class="blob b1"></span><span class="blob b2"></span>
+</div>
+
+<main>
+  <section id="select" aria-label="選擇寶寶">
+    <header class="hero">
+      <div class="tag">0–2 歲寶寶的柔軟小衣櫥</div>
+      <h1>棉花糖寶貝屋</h1>
+      <p>給小寶貝的每一天，先在這裡試穿看看</p>
+    </header>
+    <h2 class="ask">今天要幫誰挑衣服呢？</h2>
+    <div class="pick">
+      <button class="pick-card boy" data-g="boy" type="button">
+        <span class="pic"><img src="img/base-boy.jpg" alt="可愛的男寶寶" width="720" height="960"></span>
+        <span class="pill">我是男寶寶</span>
+        <span class="sub">點一下，進入男寶寶試穿間</span>
+      </button>
+      <button class="pick-card girl" data-g="girl" type="button">
+        <span class="pic"><img src="img/base-girl.jpg" alt="可愛的女寶寶" width="720" height="960"></span>
+        <span class="pill">我是女寶寶</span>
+        <span class="sub">點一下，進入女寶寶試穿間</span>
+      </button>
+    </div>
+    <p class="fine">試穿照片為 AI 生成示意圖，價格與款式以蝦皮頁面為準</p>
+  </section>
+
+  <section id="shop" hidden aria-label="試穿間">
+    <div class="topbar">
+      <div class="brand">棉花糖寶貝屋 <small id="roomName"></small></div>
+      <button id="back" class="chip" type="button">← 換性別</button>
+    </div>
+    <div class="layout">
+      <div class="stage-col">
+        <div class="stage">
+          <div class="viewer" id="viewer">
+            <div class="fade" id="fade">
+              <img id="mainImg" alt="" width="720" height="960" decoding="async">
+              <div id="frames" class="frames"></div>
+            </div>
+            <div id="loading" class="loading" hidden>360° 圖片載入中…</div>
+            <div id="hint" class="hint" hidden>← 左右拖曳旋轉 →</div>
+          </div>
+          <div class="ctrls">
+            <button id="spinBtn" class="chip accent" type="button" hidden>360° 旋轉</button>
+            <button id="autoBtn" class="chip" type="button" hidden>暫停自動旋轉</button>
+          </div>
+        </div>
+      </div>
+      <div class="info-col">
+        <article id="detail" class="detail"></article>
+        <div id="cats" class="cats" role="tablist"></div>
+        <div id="grid" class="grid"></div>
+      </div>
+    </div>
+    <p class="note">價格與款式以蝦皮商品頁為準。寶寶試穿照片與 360° 旋轉畫面為 AI 生成示意圖，實際顏色與版型以蝦皮商品頁為準。</p>
+  </section>
+</main>
+<script>window.__ITEMS__ = [{"id":"be","g":"boy","cat":"上衣","name":"《台灣出貨｜現貨》日系～春秋童裝eric carle🐛 好餓的毛毛蟲100-120cm男女童薄款長袖T恤上衣/長袖上衣","price":"價格請見蝦皮","color":"奶油色毛毛蟲","note":"男女童・長袖・純棉毛圈棉・100/110/120碼","copy":"好餓的毛毛蟲大圖印在胸口，搭配蘋果、梨子、草莓等水果，春秋薄款長袖，男女寶都適合。","href":"https://s.shopee.tw/8AYOpDjTdS","featured":true,"img":"img/t-be.jpg","thumb":"img/p-eric.jpg","spin":"be"},{"id":"b1","g":"boy","cat":"包屁衣","name":"Augelute 長袖造型包屁衣 嬰幼兒cosplay扮演服 37241","price":"NT$89","color":"機器人／星星／太空人／和服等造型","note":"長袖・cosplay 造型・紅／藍／黑／黃","copy":"長袖造型包屁衣，有機器人、太空人、和服等多種扮演款式，派對和拍照都好玩。","href":"https://s.shopee.tw/4fyWgMieOH","featured":false,"img":"img/t-b1.jpg","thumb":"img/p-b1.jpg","spin":null},{"id":"b2","g":"boy","cat":"連身衣","name":"Augelute 超級英雄系列造型衣 卡通造型包屁衣 短袖連身衣 32001","price":"NT$99–295","color":"紅／藍／灰 超級英雄","note":"短袖・附披風造型・5.0 分（1,381 則評價）","copy":"超級英雄造型連身衣，小寶貝變身英雄，萬聖節和生日派對的人氣款。","href":"https://s.shopee.tw/5AunHHgkNO","featured":false,"img":"img/t-b2.jpg","thumb":"img/p-b2.jpg","spin":null},{"id":"b3","g":"boy","cat":"套裝","name":"Augelute 長袖套裝 包屁衣上衣＋造型吊帶褲 內刷毛 50819","price":"價格請見蝦皮","color":"小熊吊帶褲套裝","note":"長袖上衣＋吊帶褲・內刷毛","copy":"條紋長袖上衣搭可愛造型吊帶褲，內刷毛，秋冬一套就暖。","href":"https://s.shopee.tw/50bN4yhNiN","featured":false,"img":"img/t-b3.jpg","thumb":"img/p-b3.jpg","spin":"b3"},{"id":"b4","g":"boy","cat":"外套","name":"Augelute 立體小熊耳朵珊瑚絨保暖外套 70006","price":"NT$99–229","color":"天空藍／深藍／灰／白／咖啡","note":"立體熊耳連帽・珊瑚絨・5.0 分（1,661 則評價）","copy":"帽子上有立體小熊耳朵，珊瑚絨柔軟保暖，秋冬外出必備。","href":"https://s.shopee.tw/4B2G5RkYPE","featured":false,"img":"img/t-b4.jpg","thumb":"img/p-b4.jpg","spin":null},{"id":"ge","g":"girl","cat":"上衣","name":"《台灣出貨｜現貨》日系～春秋童裝eric carle🐛 好餓的毛毛蟲100-120cm男女童薄款長袖T恤上衣/長袖上衣","price":"價格請見蝦皮","color":"奶油色毛毛蟲","note":"男女童・長袖・純棉毛圈棉・100/110/120碼","copy":"好餓的毛毛蟲大圖印在胸口，搭配蘋果、梨子、草莓等水果，春秋薄款長袖，男女寶都適合。","href":"https://s.shopee.tw/8AYOpDjTdS","featured":true,"img":"img/t-ge.jpg","thumb":"img/p-eric.jpg","spin":"ge"},{"id":"g5","g":"girl","cat":"包屁衣","name":"四季款長袖包屁衣 兔裝 蝴蝶衣 新生兒哈衣","price":"NT$199","color":"奶油／粉色小兔／藍色小熊","note":"長袖・四季可穿・5.0 分（469 則評價）","copy":"柔軟的長袖哈衣，兔裝與小熊造型都可愛，新生兒四季都能穿。","href":"https://s.shopee.tw/40ipt8lBkD","featured":false,"img":"img/t-g5.jpg","thumb":"img/p-g5.jpg","spin":null},{"id":"g6","g":"girl","cat":"連身衣","name":"【四口甜】ins風星月奶油系長袖包屁衣 嬰兒蝴蝶衣 59-73","price":"NT$220","color":"奶油／紫／摩卡／奶藍／綠 星月印花","note":"長袖蝴蝶衣・59–73cm・5.0 分（354 則評價）","copy":"奶油系星月印花，ins 風蝴蝶衣，多種柔和色可選。","href":"https://s.shopee.tw/60TuGpQJaZ","featured":false,"img":"img/t-g6.jpg","thumb":"img/p-g6.jpg","spin":null},{"id":"g7","g":"girl","cat":"套裝","name":"嬰幼兒聖誕節造型套裝 麋鹿／聖誕樹 包屁衣＋吊帶＋帽子 66-100cm","price":"NT$250–380","color":"紅／綠／咖啡","note":"包屁衣＋吊帶＋帽子・66–100cm・4.9 分","copy":"麋鹿、聖誕樹造型套裝，聖誕節拍照穿搭一次到位。","href":"https://s.shopee.tw/7AfreyLsDo","featured":false,"img":"img/t-g7.jpg","thumb":"img/p-g7.jpg","spin":"g7"},{"id":"g8","g":"girl","cat":"外套","name":"Augelute 動物紋保暖斗篷外套 連帽兩面穿 60324","price":"NT$119","color":"粉豹紋／公主／淺藍／駝色","note":"連帽斗篷・兩面可穿・保暖","copy":"連帽斗篷好穿脫，兩面都能穿，披上就有造型。","href":"https://s.shopee.tw/70MRSfMVYn","featured":false,"img":"img/t-g8.jpg","thumb":"img/p-g8.jpg","spin":null}];</script>
+<script src="app.js"></script>
+</body>
+</html>
